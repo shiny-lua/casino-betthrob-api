@@ -1,0 +1,35 @@
+{
+    "compilerOptions": {
+        "module": "commonjs",
+        "esModuleInterop": true,
+        "target": "es6",
+        "moduleResolution": "node",
+        "sourceMap": true,
+        "outDir": "dist",
+        "baseUrl": "src",
+        "rootDir": "src",
+        "paths": {
+            "@main/*": [
+                "main/*"
+            ],
+            "@utils/*": [
+                "utils/*"
+            ],
+            "@config/*": [
+                "config/*"
+            ],
+            "@middlewares/*": [
+                "middlewares/*"
+            ]
+        },
+        "lib": [
+            "es2021"
+        ],
+    },
+    "include": [
+        "src/**/**/*.ts"
+    ],
+    "exclude": [
+        "node_modules"
+    ]
+}
